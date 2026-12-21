@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172b4d"/>
+      <stop offset="100%" stop-color="#0f1e36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <rect x="80" y="90" width="640" height="420" rx="8" fill="none" stroke="rgba(180,138,62,0.3)" stroke-width="2"/>
+  <line x1="160" y1="360" x2="640" y2="360" stroke="#b48a3e" stroke-width="3"/>
+  <rect x="200" y="220" width="90" height="140" fill="rgba(255,255,255,0.07)"/>
+  <rect x="330" y="180" width="90" height="180" fill="rgba(255,255,255,0.1)"/>
+  <rect x="460" y="140" width="90" height="220" fill="rgba(180,138,62,0.22)"/>
+  <text x="400" y="430" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="18" letter-spacing="2">RESEARCH &amp; COLLABORATION ROOM</text>
+</svg>

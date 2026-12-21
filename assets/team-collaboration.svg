@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1e36"/>
+      <stop offset="100%" stop-color="#243b55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg3)"/>
+  <circle cx="320" cy="240" r="46" fill="rgba(255,255,255,0.14)"/>
+  <circle cx="480" cy="240" r="46" fill="rgba(180,138,62,0.24)"/>
+  <path d="M250 380 C250 325 285 305 320 305 C355 305 390 325 390 380 Z" fill="rgba(255,255,255,0.12)"/>
+  <path d="M410 380 C410 325 445 305 480 305 C515 305 550 325 550 380 Z" fill="rgba(180,138,62,0.2)"/>
+  <text x="400" y="450" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="18" letter-spacing="2">LEADERSHIP &amp; TEAM</text>
+</svg>

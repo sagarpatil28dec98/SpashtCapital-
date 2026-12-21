@@ -1,0 +1,395 @@
+/* Spasht Capital Private Limited - Institutional Light (True North-inspired) */
+:root {
+  --navy: #0b1f3a;
+  --navy-deep: #071426;
+  --teal: #0f766e;
+  --text: #1e293b;
+  --muted: #64748b;
+  --bg: #ffffff;
+  --bg-alt: #f8fafc;
+  --border: #e2e8f0;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Libre Baskerville', Georgia, serif;
+  --transition: all 0.2s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* Header */
+.tn-header {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.tn-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 78px;
+}
+
+.tn-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.tn-brand strong {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--navy);
+  letter-spacing: -0.2px;
+}
+
+.tn-brand span {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: var(--teal);
+  font-weight: 600;
+}
+
+.tn-brand-light strong {
+  color: #ffffff;
+}
+
+.tn-brand-light span {
+  color: #5eead4;
+}
+
+.tn-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.tn-links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.tn-links a:hover {
+  color: var(--teal);
+}
+
+/* Buttons */
+.tn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 22px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  border-radius: 3px;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.tn-btn-primary {
+  background: var(--navy);
+  color: #ffffff !important;
+  border: 1px solid var(--navy);
+}
+
+.tn-btn-primary:hover {
+  background: var(--teal);
+  border-color: var(--teal);
+}
+
+.tn-btn-outline {
+  background: transparent;
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+.tn-btn-outline:hover {
+  background: var(--navy);
+  color: #ffffff;
+}
+
+/* Hero */
+.tn-hero {
+  padding: 72px 0 84px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.tn-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 52px;
+  align-items: center;
+}
+
+.tn-eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  color: var(--teal);
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.tn-hero-content h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 4.2vw, 3.5rem);
+  color: var(--navy);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.tn-hero-content p {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 520px;
+  margin-bottom: 28px;
+}
+
+.tn-hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.tn-hero-visual img {
+  display: block;
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 20px 40px rgba(11, 31, 58, 0.08);
+}
+
+/* Pillars Strip */
+.tn-pillars {
+  background: var(--navy);
+  color: #ffffff;
+  padding: 40px 0;
+}
+
+.tn-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.tn-pillar-label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #5eead4;
+  margin-bottom: 6px;
+}
+
+.tn-pillar strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+.tn-pillar p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+/* Sections */
+.tn-section {
+  padding: 80px 0;
+}
+
+.tn-section-alt {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.tn-split {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.tn-split h2,
+.tn-section-head h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.tn-lead {
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+
+.tn-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--teal);
+  border-bottom: 1px solid var(--teal);
+  padding-bottom: 2px;
+}
+
+.tn-link:hover {
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+.tn-section-head {
+  margin-bottom: 40px;
+}
+
+/* Grids */
+.tn-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.tn-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--navy);
+  padding: 32px;
+  border-radius: 3px;
+  transition: var(--transition);
+}
+
+.tn-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.06);
+  border-top-color: var(--teal);
+}
+
+.tn-num {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--teal);
+  margin-bottom: 10px;
+}
+
+.tn-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.tn-card p {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.tn-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tn-service {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  padding: 30px;
+  border-radius: 3px;
+  transition: var(--transition);
+}
+
+.tn-service:hover {
+  background: var(--bg);
+  box-shadow: 0 10px 24px rgba(11, 31, 58, 0.05);
+}
+
+.tn-service h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.tn-service p {
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+
+/* Footer */
+.tn-footer {
+  background: var(--navy-deep);
+  color: #cbd5e1;
+  padding: 48px 0;
+}
+
+.tn-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.tn-footer-sub {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-top: 10px;
+}
+
+.tn-footer-links {
+  display: flex;
+  gap: 24px;
+  font-size: 0.9rem;
+}
+
+.tn-footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .tn-hero-grid,
+  .tn-pillars-grid,
+  .tn-split,
+  .tn-grid-2,
+  .tn-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .tn-links {
+    display: none;
+  }
+}
